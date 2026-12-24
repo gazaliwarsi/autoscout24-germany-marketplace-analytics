@@ -25,6 +25,20 @@ The project uses listings and **asking prices**. It does not interpret asking pr
 
 ## 3. Preparation
 
+### Python (pandas)
+
+Python was used at the start of the project, before the SQL and Power BI work, to:
+
+- load the original CSV file and inspect its structure, column names and data types
+- examine missing values
+- check duplicate records and duplicate listing IDs
+- check unusual asking prices (extremely high and suspiciously low)
+- examine invalid or future registration dates
+- identify mileage values stored as text
+- explore the distribution of countries, brands, fuel categories, seller types and asking prices
+
+This step showed which data-quality issues needed attention. The filtering and cleaning itself was then done in SQL and Power Query.
+
 ### SQL
 
 SQLite was used for:
@@ -36,6 +50,7 @@ SQLite was used for:
 - brand/model listing volume
 - vehicle-age analysis
 - benchmark-oriented exploration
+- independent validation of the dashboard KPIs
 
 ### Power Query
 

@@ -73,6 +73,14 @@ The model benchmark uses the **median asking price for the same brand + model** 
 
 ### Data preparation
 
+**Python / pandas (first look and data-quality checks)**
+- inspected the raw CSV: 118,382 rows, 75 columns, data types
+- checked missing values, duplicate records and duplicate listing IDs
+- checked unusual asking prices, invalid or future registration dates, and mileage stored as text
+- explored the distribution of countries, brands, fuel categories, seller types and prices
+
+Python was used to understand the data and find quality issues. The filtering and cleaning for the dashboard was done in SQL and Power Query.
+
 **Power Query**
 - type conversion
 - vehicle-age calculation
@@ -88,6 +96,7 @@ The model benchmark uses the **median asking price for the same brand + model** 
 - brand/model listing volume
 - mileage analysis
 - marketplace segmentation
+- independent check of the dashboard KPIs
 
 **Power BI / DAX**
 - KPI measures
